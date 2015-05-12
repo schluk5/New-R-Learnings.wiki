@@ -1,5 +1,8 @@
 # NEUE FANCY R DINGE
 
+## Markdown Syntax
+[Link](https://guides.github.com/features/mastering-markdown/)
+
 #Heading
 ## Secondary Heading
 ### Tertiary Heading
