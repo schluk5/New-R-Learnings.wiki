@@ -16,7 +16,7 @@ Normal Text...
 * functions können eine function als Rückgabewert haben
 
 ## function environment
-* ls(environment(functionname))
+* `ls(environment(functionname))`
  * listet alle Objekte auf, die innerhalb der Funtion definiert sind
-* get("objektname", environment(functionsname))
+* `get("objektname", environment(functionsname))`
  * um auf das jeweilige Objekt zugreifen zu können
