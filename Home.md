@@ -18,3 +18,5 @@ Normal Text...
 ## function environment
 * ls(environment(functionname))
  * listet alle Objekte auf, die innerhalb der Funtion definiert sind
+* get("objektname", environment(functionsname))
+ * um auf das jeweilige Objekt zugreifen zu können
